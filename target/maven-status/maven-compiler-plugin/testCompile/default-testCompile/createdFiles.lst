@@ -1,0 +1,14 @@
+pageObject\blazeDemoSelect.class
+stepsDefinition\BlazeDemoChoose.class
+common\CommonFunctions.class
+pageObject\blazeDemoPurchase.class
+common\CommonSteps.class
+stepsDefinition\APITesting.class
+common\RunParallel.class
+common\ContextSteps.class
+common\ThreadWebDriver.class
+stepsDefinition\BlazeDemoSearch.class
+pageObject\BlazeDemoPage.class
+stepsDefinition\BlazeDemoPurchase.class
+pageObject\blazeDemoChoose.class
+stepsDefinition\BlazeDemoSelect.class

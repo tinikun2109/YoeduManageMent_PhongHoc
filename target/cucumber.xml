@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="39.348" tests="1" skipped="0" failures="0" errors="0">
+<testcase classname="Blaze Demo" name="Test Blaze Demo - Example #1.1" time="39.227">
+<system-out><![CDATA[
+Given I open web page.......................................................passed
+Then I select flight from "Boston" to "London"..............................passed
+And I verify title page is "BlazeDemo - reserve"............................passed
+And I click Choose This FLight..............................................passed
+And I verify title page is "BlazeDemo Purchase".............................passed
+And I enter detail information..............................................passed
+And I verify title page is "BlazeDemo Confirmation".........................passed
+]]></system-out>
+</testcase>
+</testsuite>
